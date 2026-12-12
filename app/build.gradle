@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.yuszx.autobeli'
+    compileSdk 34
+    defaultConfig { applicationId 'com.yuszx.autobeli'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
+}
